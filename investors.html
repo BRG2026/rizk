@@ -17,22 +17,24 @@
 <!-- Android "Add to Home screen" -->
 <link rel="manifest" href="/site.webmanifest?v=2">
 <meta name="theme-color" content="#fbfbf5">
-<meta name="description" content="Invest in Riziki Nature Based Solutions, which turns invasive mesquite in Kenya into biochar, carbon removal, a soil amendment and kiln technology, with community benefit at the centre.">
+<meta name="description" content="Invest in Riziki, which turns invasive mesquite in Kenya into biochar, carbon removal credits, soil amendment and kilns, with community benefit at its centre.">
 <link rel="canonical" href="https://nbs-ea.com/investors">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Riziki Nature Based Solutions">
 <meta property="og:title" content="For investors: invest in biochar from invasive mesquite in Kenya | Riziki Nature Based Solutions">
-<meta property="og:description" content="Invest in Riziki Nature Based Solutions, which turns invasive mesquite in Kenya into biochar, carbon removal, a soil amendment and kiln technology, with community benefit at the centre.">
+<meta property="og:description" content="Invest in Riziki, which turns invasive mesquite in Kenya into biochar, carbon removal credits, soil amendment and kilns, with community benefit at its centre.">
 <meta property="og:url" content="https://nbs-ea.com/investors">
 <meta property="og:image" content="https://nbs-ea.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Riziki Nature Based Solutions logo: a drawing of a giraffe beside the company name">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="For investors: invest in biochar from invasive mesquite in Kenya | Riziki Nature Based Solutions">
-<meta name="twitter:description" content="Invest in Riziki Nature Based Solutions, which turns invasive mesquite in Kenya into biochar, carbon removal, a soil amendment and kiln technology, with community benefit at the centre.">
+<meta name="twitter:description" content="Invest in Riziki, which turns invasive mesquite in Kenya into biochar, carbon removal credits, soil amendment and kilns, with community benefit at its centre.">
 <meta name="twitter:image" content="https://nbs-ea.com/og-image.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta name="twitter:image:alt" content="Riziki Nature Based Solutions logo: a drawing of a giraffe beside the company name">
+<link rel="preload" href="fonts/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cormorant-garamond-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -87,7 +89,7 @@
   </ul>
   <p class="story-text">Together these give you both measurable climate impact and real rural development.</p>
 </div></div></section>
-<section class="section wwd-tight" style="background:var(--bg-a)" aria-labelledby="inv-measure-heading"><div class="section-narrow inv-split"><div class="inv-photo"><img src="assets/inv-gps.png" alt="GPS outline of a cleared plot, mapped on a phone by the Riziki field team" class="inv-gps" loading="lazy"></div><div>
+<section id="measure" class="section wwd-tight" style="background:var(--bg-a)" aria-labelledby="inv-measure-heading"><div class="section-narrow inv-split"><div class="inv-photo"><img src="assets/inv-gps.png" alt="GPS outline of a cleared plot, mapped on a phone by the Riziki field team" class="inv-gps" loading="lazy"></div><div>
   <p class="section-label">Proof in the field</p>
   <h2 class="section-heading" id="inv-measure-heading" style="color:var(--brown)">Measured impact, tracked in the field</h2>
   <p class="story-text">We measure what our work achieves in four ways:</p>
@@ -125,7 +127,7 @@
         </div>
         <p class="counter"><span id="msg-count">0</span> of 500 max characters</p>
         <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-        <label class="consent"><input type="checkbox" name="consent" required data-msg="Please tick the box so we can reply."><span>I agree that Riziki may use these details to reply to my enquiry. *</span></label><p class="err" data-for="consent"></p>
+        <label class="consent"><input type="checkbox" name="consent" required data-msg="Please tick the box so we can reply."><span>I agree that Riziki may use these details to reply to my enquiry, as described in the <a class="inline-link" href="/privacy" target="_blank" rel="noopener">privacy notice</a>. *</span></label><p class="err" data-for="consent"></p>
         <button type="submit" class="btn-primary submit"><span class="btn-label">Send message</span><span class="spinner" aria-hidden="true"></span></button><p id="form-status" class="form-status" role="status" aria-live="polite"></p>
       </form>
       <div id="form-success" class="form-success" hidden tabindex="-1">
@@ -150,6 +152,7 @@
   <div class="footer-news">
     <div><p class="footer-col-title">Get updates from the field</p><p class="footer-legal">A short update every few months. You can unsubscribe at any time.</p></div>
     <form class="signup js-signup" novalidate>
+      <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
       <label class="sr-only" for="su-email">Email address</label>
       <input id="su-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
       <button type="submit" class="btn-primary">Subscribe</button>
@@ -176,6 +179,8 @@
       <ul class="footer-col-links">
         <li><a href="/investors#get-in-touch">Contact us</a></li>
         <li><a href="/faq">FAQ</a></li>
+        <li><a href="/privacy">Privacy notice</a></li>
+        <li><a href="/terms">Terms of use</a></li>
         <li><a href="https://www.linkedin.com/company/riziki-nature-based-solutions/" target="_blank" rel="noopener">LinkedIn</a></li>
       </ul>
     </div>
@@ -187,4 +192,5 @@
 </footer>
 <script src="js/config.js"></script>
 <script src="js/main.js"></script>
+</body>
 </html>
